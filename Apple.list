@@ -1,5 +1,6 @@
-# Proxy rules for Apple using in Surge
-
+# Name: Apple
+# Author: Klay Zhang
+# Last update: 2026-12-30T1509
 DOMAIN,apple.comscoreresearch.com
 DOMAIN,books.itunes.apple.com
 DOMAIN,cvws.icloud-content.com
@@ -62,4 +63,6 @@ DOMAIN-SUFFIX,idmsa.apple.com
 DOMAIN-SUFFIX,appleid.apple.com
 DOMAIN-SUFFIX,account.apple.com
 DOMAIN-SUFFIX,setup.icloud.com
+DOMAIN-SUFFIX,mcc.icloud.com
 DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN-SUFFIX,escrowproxy.icloud.com
